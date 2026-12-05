@@ -4529,13 +4529,13 @@
 		(uuid "3e6242d9-4aa0-4315-914c-492345d6e9cf")
 	)
 	(junction
-		(at 123.19 323.85)
+		(at 117.094 292.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "41ddb593-c0ec-40e2-a386-b71374676bd3")
 	)
 	(junction
-		(at 123.19 292.1)
+		(at 123.19 323.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "43072ca6-2d29-4937-aa88-bb757337c682")
@@ -4571,13 +4571,13 @@
 		(uuid "59cf1aaa-50e2-4c3e-883e-38c5f6b48487")
 	)
 	(junction
-		(at 135.89 308.61)
+		(at 136.906 304.292)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "649c66a4-5b11-44cb-a259-c7ecf9232aa8")
 	)
 	(junction
-		(at 176.53 323.85)
+		(at 176.784 292.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6856b4bb-b475-4bb4-947a-85826e3abd23")
@@ -4661,7 +4661,7 @@
 		(uuid "9d576d02-32fe-448c-aa8b-6778197edac1")
 	)
 	(junction
-		(at 189.23 308.61)
+		(at 194.31 306.578)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9d806aa3-b6e5-47f7-9e07-ff18e537983e")
@@ -4691,7 +4691,7 @@
 		(uuid "c0533690-5680-4bde-9a43-68c164f27895")
 	)
 	(junction
-		(at 176.53 292.1)
+		(at 176.53 323.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c0c631c5-1389-4721-a959-ca9eb5978790")
@@ -4818,7 +4818,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 321.31) (xy 106.68 314.96)
+			(xy 100.584 289.56) (xy 100.584 283.21)
 		)
 		(stroke
 			(width 0)
@@ -4858,7 +4858,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 353.06) (xy 151.13 311.15)
+			(xy 151.13 353.06) (xy 151.13 309.118)
 		)
 		(stroke
 			(width 0)
@@ -4958,7 +4958,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 283.21) (xy 123.19 292.1)
+			(xy 123.19 314.96) (xy 123.19 323.85)
 		)
 		(stroke
 			(width 0)
@@ -5208,6 +5208,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 294.64) (xy 100.584 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19bdebbb-eb4b-4c39-bc87-ff2343a11282")
+	)
+	(wire
+		(pts
 			(xy 52.07 321.31) (xy 55.88 321.31)
 		)
 		(stroke
@@ -5328,7 +5338,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 283.21) (xy 176.53 283.21)
+			(xy 160.02 314.96) (xy 176.53 314.96)
 		)
 		(stroke
 			(width 0)
@@ -5538,7 +5548,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 308.61) (xy 187.96 308.61)
+			(xy 194.31 306.578) (xy 193.04 306.578)
 		)
 		(stroke
 			(width 0)
@@ -5598,7 +5608,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 314.96) (xy 123.19 323.85)
+			(xy 117.094 283.21) (xy 117.094 292.1)
 		)
 		(stroke
 			(width 0)
@@ -5718,7 +5728,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 306.07) (xy 119.38 299.72)
+			(xy 120.396 301.752) (xy 120.396 295.402)
 		)
 		(stroke
 			(width 0)
@@ -5778,7 +5788,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 283.21) (xy 176.53 292.1)
+			(xy 176.53 314.96) (xy 176.53 323.85)
 		)
 		(stroke
 			(width 0)
@@ -5968,7 +5978,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 308.61) (xy 137.16 308.61)
+			(xy 136.906 304.292) (xy 138.176 304.292)
 		)
 		(stroke
 			(width 0)
@@ -6138,7 +6148,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 292.1) (xy 125.73 292.1)
+			(xy 123.19 323.85) (xy 125.73 323.85)
 		)
 		(stroke
 			(width 0)
@@ -6208,7 +6218,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 299.72) (xy 189.23 308.61)
+			(xy 194.31 297.688) (xy 194.31 306.578)
 		)
 		(stroke
 			(width 0)
@@ -6318,7 +6328,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 289.56) (xy 160.02 283.21)
+			(xy 160.02 321.31) (xy 160.02 314.96)
 		)
 		(stroke
 			(width 0)
@@ -6328,7 +6338,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 314.96) (xy 176.53 323.85)
+			(xy 176.784 283.21) (xy 176.784 292.1)
 		)
 		(stroke
 			(width 0)
@@ -6498,16 +6508,6 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 311.15) (xy 99.06 311.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69737875-4bda-48af-a1e4-c5e9c9a4cbeb")
-	)
-	(wire
-		(pts
 			(xy 78.74 90.17) (xy 86.36 90.17)
 		)
 		(stroke
@@ -6588,7 +6588,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 314.96) (xy 123.19 314.96)
+			(xy 100.584 283.21) (xy 117.094 283.21)
 		)
 		(stroke
 			(width 0)
@@ -6648,7 +6648,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 292.1) (xy 121.92 292.1)
+			(xy 123.19 323.85) (xy 121.92 323.85)
 		)
 		(stroke
 			(width 0)
@@ -6738,7 +6738,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 299.72) (xy 189.23 299.72)
+			(xy 177.8 297.688) (xy 194.31 297.688)
 		)
 		(stroke
 			(width 0)
@@ -6755,6 +6755,16 @@
 			(type default)
 		)
 		(uuid "7d983750-2543-4eb6-bb36-dbd7b2106c88")
+	)
+	(wire
+		(pts
+			(xy 120.396 306.832) (xy 99.06 306.832)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7dcbec39-e34d-41b0-a7d0-435f3abd986a")
 	)
 	(wire
 		(pts
@@ -6778,7 +6788,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 323.85) (xy 175.26 323.85)
+			(xy 176.784 292.1) (xy 175.514 292.1)
 		)
 		(stroke
 			(width 0)
@@ -6828,7 +6838,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 283.21) (xy 123.19 283.21)
+			(xy 106.68 314.96) (xy 123.19 314.96)
 		)
 		(stroke
 			(width 0)
@@ -6855,16 +6865,6 @@
 			(type default)
 		)
 		(uuid "82f8c7a1-5c39-46da-aed6-4dd4d350413b")
-	)
-	(wire
-		(pts
-			(xy 95.25 294.64) (xy 106.68 294.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "835a016b-a5b5-49ef-847e-fdca3b914cda")
 	)
 	(wire
 		(pts
@@ -7058,7 +7058,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 323.85) (xy 179.07 323.85)
+			(xy 176.784 292.1) (xy 179.324 292.1)
 		)
 		(stroke
 			(width 0)
@@ -7088,7 +7088,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 323.85) (xy 121.92 323.85)
+			(xy 117.094 292.1) (xy 115.824 292.1)
 		)
 		(stroke
 			(width 0)
@@ -7118,7 +7118,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 314.96) (xy 176.53 314.96)
+			(xy 160.274 283.21) (xy 176.784 283.21)
 		)
 		(stroke
 			(width 0)
@@ -7165,6 +7165,16 @@
 			(type default)
 		)
 		(uuid "92fbb406-61b5-4228-8a43-b08215af74b9")
+	)
+	(wire
+		(pts
+			(xy 147.32 294.64) (xy 160.274 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93315a46-4028-45a6-aa94-696b15bd3037")
 	)
 	(wire
 		(pts
@@ -7238,13 +7248,13 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 311.15) (xy 99.06 322.58)
+			(xy 99.06 306.832) (xy 99.06 322.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "98032efe-4f2e-420b-9ba0-e3052fd3cca4")
+		(uuid "97495d31-2a73-4d61-95aa-903ebe9cb4d0")
 	)
 	(wire
 		(pts
@@ -7898,7 +7908,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 321.31) (xy 160.02 314.96)
+			(xy 160.274 289.56) (xy 160.274 283.21)
 		)
 		(stroke
 			(width 0)
@@ -8098,7 +8108,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 311.15) (xy 172.72 311.15)
+			(xy 151.13 309.118) (xy 177.8 309.118)
 		)
 		(stroke
 			(width 0)
@@ -8228,7 +8238,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 306.07) (xy 172.72 299.72)
+			(xy 177.8 304.038) (xy 177.8 297.688)
 		)
 		(stroke
 			(width 0)
@@ -8438,7 +8448,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 292.1) (xy 179.07 292.1)
+			(xy 176.53 323.85) (xy 179.07 323.85)
 		)
 		(stroke
 			(width 0)
@@ -8498,16 +8508,6 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 294.64) (xy 147.32 294.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e37b85af-98f7-4057-aa9a-acafa6660fe4")
-	)
-	(wire
-		(pts
 			(xy 453.39 171.196) (xy 454.66 171.196)
 		)
 		(stroke
@@ -8538,7 +8538,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 308.61) (xy 134.62 308.61)
+			(xy 136.906 304.292) (xy 135.636 304.292)
 		)
 		(stroke
 			(width 0)
@@ -8588,7 +8588,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 323.85) (xy 125.73 323.85)
+			(xy 117.094 292.1) (xy 119.634 292.1)
 		)
 		(stroke
 			(width 0)
@@ -8658,7 +8658,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 299.72) (xy 135.89 299.72)
+			(xy 120.396 295.402) (xy 136.906 295.402)
 		)
 		(stroke
 			(width 0)
@@ -8668,7 +8668,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 292.1) (xy 175.26 292.1)
+			(xy 176.53 323.85) (xy 175.26 323.85)
 		)
 		(stroke
 			(width 0)
@@ -8758,7 +8758,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 308.61) (xy 190.5 308.61)
+			(xy 194.31 306.578) (xy 195.58 306.578)
 		)
 		(stroke
 			(width 0)
@@ -8778,7 +8778,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 299.72) (xy 135.89 308.61)
+			(xy 136.906 295.402) (xy 136.906 304.292)
 		)
 		(stroke
 			(width 0)
@@ -8828,7 +8828,7 @@
 	)
 	(wire
 		(pts
-			(xy 106.68 289.56) (xy 106.68 283.21)
+			(xy 106.68 321.31) (xy 106.68 314.96)
 		)
 		(stroke
 			(width 0)
@@ -9162,7 +9162,7 @@
 		(uuid "1af8555d-0c21-4aed-bdea-ca34d5e5bcf3")
 	)
 	(label "V5_DAC"
-		(at 179.07 292.1 0)
+		(at 179.07 323.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9406,7 +9406,7 @@
 		(uuid "5571b7fe-ae8a-477b-8b7d-112ca71e01c2")
 	)
 	(label "V7_DAC"
-		(at 179.07 323.85 0)
+		(at 179.324 292.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9468,7 +9468,7 @@
 		(uuid "64a90261-d92c-440f-a7de-9793a15a2e7a")
 	)
 	(label "V1_DAC"
-		(at 125.73 292.1 0)
+		(at 125.73 323.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9613,7 +9613,7 @@
 		(uuid "92a74b5e-c12e-44e0-8a71-04d593508a6e")
 	)
 	(label "V2_DAC"
-		(at 137.16 308.61 0)
+		(at 138.176 304.292 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -9633,7 +9633,7 @@
 		(uuid "9309f622-1bf2-426b-87e0-8d3f7711e12d")
 	)
 	(label "V3_DAC"
-		(at 125.73 323.85 0)
+		(at 119.634 292.1 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10014,7 +10014,7 @@
 		(uuid "f9078bfc-8fb0-4f68-baff-8f1c50cf9899")
 	)
 	(label "V6_DAC"
-		(at 190.5 308.61 0)
+		(at 195.58 306.578 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -15361,7 +15361,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 127 308.61 0)
+		(at 128.016 304.292 0)
 		(mirror x)
 		(unit 2)
 		(body_style 1)
@@ -15370,10 +15370,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4d2f6707-8411-497a-95dd-9ecc81c04db1")
 		(property "Reference" "U2"
-			(at 127 316.23 0)
+			(at 128.016 311.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15383,7 +15382,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 127 318.77 0)
+			(at 127.762 313.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15393,7 +15392,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 125.73 311.15 0)
+			(at 126.746 306.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15404,7 +15403,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 128.27 313.69 0)
+			(at 129.286 309.372 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15415,7 +15414,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 127 308.61 0)
+			(at 128.016 304.292 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15588,7 +15587,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 180.34 308.61 0)
+		(at 185.42 306.578 0)
 		(mirror x)
 		(unit 2)
 		(body_style 1)
@@ -15600,7 +15599,7 @@
 		(fields_autoplaced yes)
 		(uuid "510a4aa2-fd1e-44ff-8607-49df36079a0e")
 		(property "Reference" "U4"
-			(at 180.34 316.23 0)
+			(at 185.42 314.198 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15610,7 +15609,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 180.34 318.77 0)
+			(at 185.42 316.738 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15620,7 +15619,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 179.07 311.15 0)
+			(at 184.15 309.118 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15631,7 +15630,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 181.61 313.69 0)
+			(at 186.69 311.658 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15642,7 +15641,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 180.34 308.61 0)
+			(at 185.42 306.578 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16305,7 +16304,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 114.3 292.1 0)
+		(at 114.3 323.85 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -16317,7 +16316,7 @@
 		(fields_autoplaced yes)
 		(uuid "5d80ce45-2aca-4ee5-a0a1-991abe79fc96")
 		(property "Reference" "U2"
-			(at 114.3 299.72 0)
+			(at 114.3 331.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16327,7 +16326,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 114.3 302.26 0)
+			(at 114.3 334.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16337,7 +16336,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 113.03 294.64 0)
+			(at 113.03 326.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16348,7 +16347,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 115.57 297.18 0)
+			(at 115.57 328.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16359,7 +16358,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 114.3 292.1 0)
+			(at 114.3 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21630,7 +21629,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 167.64 323.85 0)
+		(at 167.894 292.1 0)
 		(mirror x)
 		(unit 3)
 		(body_style 1)
@@ -21642,7 +21641,7 @@
 		(fields_autoplaced yes)
 		(uuid "cc4953d4-8276-4e16-a5ce-2a9d199bb768")
 		(property "Reference" "U4"
-			(at 167.64 331.47 0)
+			(at 167.894 299.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21652,7 +21651,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 167.64 334.01 0)
+			(at 167.894 302.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21662,7 +21661,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 166.37 326.39 0)
+			(at 166.624 294.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21673,7 +21672,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 168.91 328.93 0)
+			(at 169.164 297.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21684,7 +21683,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 167.64 323.85 0)
+			(at 167.894 292.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21747,7 +21746,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 167.64 292.1 0)
+		(at 167.64 323.85 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -21759,7 +21758,7 @@
 		(fields_autoplaced yes)
 		(uuid "ce68f39b-baf7-4b20-a87c-512ea3422e45")
 		(property "Reference" "U4"
-			(at 167.64 299.72 0)
+			(at 167.64 331.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21769,7 +21768,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 167.64 302.26 0)
+			(at 167.64 334.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21779,7 +21778,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 166.37 294.64 0)
+			(at 166.37 326.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21790,7 +21789,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 168.91 297.18 0)
+			(at 168.91 328.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21801,7 +21800,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 167.64 292.1 0)
+			(at 167.64 323.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23711,7 +23710,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 114.3 323.85 0)
+		(at 108.204 292.1 0)
 		(mirror x)
 		(unit 3)
 		(body_style 1)
@@ -23723,7 +23722,7 @@
 		(fields_autoplaced yes)
 		(uuid "f42ef5ed-7ccb-4a9a-958c-503ab12b84a9")
 		(property "Reference" "U2"
-			(at 114.3 331.47 0)
+			(at 108.204 299.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23733,7 +23732,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 114.3 334.01 0)
+			(at 108.204 302.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23743,7 +23742,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 113.03 326.39 0)
+			(at 106.934 294.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23754,7 +23753,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 115.57 328.93 0)
+			(at 109.474 297.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23765,7 +23764,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 114.3 323.85 0)
+			(at 108.204 292.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
