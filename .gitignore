@@ -17,6 +17,7 @@ Panel
 *.zip
 *-backups
 *.history
+*.history_trim
 *.lck
 *check.log
 *.kicad_prl
