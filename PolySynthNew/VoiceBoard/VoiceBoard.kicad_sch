@@ -2048,6 +2048,52 @@
 		)
 	)
 	(sheet
+		(at 218.44 17.78)
+		(size 60.96 43.18)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b37a56c4-3b8d-4e7f-aab0-141c0da560b8")
+		(property "Sheetname" "CV Generation"
+			(at 218.44 17.0684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CVdemux.kicad_sch"
+			(at 218.44 61.5446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "VoiceBoard"
+				(path "/13e0b5b9-8087-44b1-9a4a-b13c05970192"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 160.02 17.78)
 		(size 55.88 43.18)
 		(exclude_from_sim no)

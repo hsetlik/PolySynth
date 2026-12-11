@@ -847,7 +847,7 @@
         "uuid": "13e0b5b9-8087-44b1-9a4a-b13c05970192"
       }
     ],
-    "used_designators": "#PWR107,U13",
+    "used_designators": "U1",
     "variants": []
   },
   "sheets": [
@@ -866,6 +866,10 @@
     [
       "548c013b-935b-4091-b7c0-a6eb640a913e",
       "Filter"
+    ],
+    [
+      "b37a56c4-3b8d-4e7f-aab0-141c0da560b8",
+      "CV Generation"
     ]
   ],
   "text_variables": {},
