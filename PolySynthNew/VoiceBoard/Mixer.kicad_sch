@@ -5659,8 +5659,7 @@
 	)
 	(symbol
 		(lib_id "Potentiometer_Digital:MCP4451-xxxx-ST")
-		(at 152.4 201.93 0)
-		(mirror y)
+		(at 152.4 201.93 180)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5670,7 +5669,7 @@
 		(dnp no)
 		(uuid "40d9d60b-9329-421d-a237-12a99006dbfb")
 		(property "Reference" "U3"
-			(at 146.05 200.6599 0)
+			(at 146.05 203.2001 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5681,7 +5680,7 @@
 			)
 		)
 		(property "Value" "MCP4451-104E"
-			(at 146.05 203.1999 0)
+			(at 146.05 200.6601 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5692,7 +5691,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 148.9202 206.8576 0)
+			(at 148.9202 197.0024 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5703,7 +5702,7 @@
 			)
 		)
 		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
-			(at 148.9202 209.3976 0)
+			(at 148.9202 194.4624 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6494,8 +6493,7 @@
 	)
 	(symbol
 		(lib_id "Potentiometer_Digital:MCP4451-xxxx-ST")
-		(at 92.71 227.33 0)
-		(mirror y)
+		(at 92.71 227.33 180)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6503,10 +6501,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "62e2e671-8653-4233-8663-43a4d28bbb11")
 		(property "Reference" "U3"
-			(at 86.36 226.0599 0)
+			(at 86.36 228.6001 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6517,7 +6514,7 @@
 			)
 		)
 		(property "Value" "MCP4451-104E"
-			(at 86.36 228.5999 0)
+			(at 86.36 226.0601 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6528,7 +6525,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 89.2302 232.2576 0)
+			(at 89.2302 222.4024 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6539,7 +6536,7 @@
 			)
 		)
 		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
-			(at 89.2302 234.7976 0)
+			(at 89.2302 219.8624 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6907,8 +6904,7 @@
 	)
 	(symbol
 		(lib_id "Potentiometer_Digital:MCP4451-xxxx-ST")
-		(at 93.98 172.72 0)
-		(mirror y)
+		(at 93.98 172.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6916,10 +6912,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6b4e4ac1-636b-4a67-a70d-f5a8565c8a3c")
 		(property "Reference" "U3"
-			(at 87.63 171.4499 0)
+			(at 87.63 173.9901 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6930,7 +6925,7 @@
 			)
 		)
 		(property "Value" "MCP4451-104E"
-			(at 87.63 173.9899 0)
+			(at 87.63 171.4501 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6941,7 +6936,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 90.5002 177.6476 0)
+			(at 90.5002 167.7924 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6952,7 +6947,7 @@
 			)
 		)
 		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
-			(at 90.5002 180.1876 0)
+			(at 90.5002 165.2524 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7955,8 +7950,7 @@
 	)
 	(symbol
 		(lib_id "Potentiometer_Digital:MCP4451-xxxx-ST")
-		(at 97.79 43.18 0)
-		(mirror y)
+		(at 156.21 72.39 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7964,10 +7958,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "8bcc090f-e910-4712-8bdd-5832955c75e8")
 		(property "Reference" "U4"
-			(at 91.44 41.9099 0)
+			(at 149.86 73.6601 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7978,7 +7971,7 @@
 			)
 		)
 		(property "Value" "MCP4451-104E"
-			(at 91.44 44.4499 0)
+			(at 149.86 71.1201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7989,7 +7982,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 94.3102 48.1076 0)
+			(at 152.7302 67.4624 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8000,7 +7993,7 @@
 			)
 		)
 		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
-			(at 94.3102 50.6476 0)
+			(at 152.7302 64.9224 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8011,7 +8004,7 @@
 			)
 		)
 		(property "Description" "Quad 8 Bit Digital Potentiometer, I²C, Volatile Memory, TSSOP-20"
-			(at 97.79 43.18 0)
+			(at 156.21 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8389,7 +8382,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 148.59 184.15 0)
+		(at 152.4 54.61 0)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -8400,7 +8393,7 @@
 		(dnp no)
 		(uuid "9e0b4ee7-1f5d-44a8-b3aa-8b2aae66e9b8")
 		(property "Reference" "U2"
-			(at 148.59 194.31 0)
+			(at 152.4 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8410,7 +8403,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 148.59 191.77 0)
+			(at 152.4 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8420,7 +8413,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 147.32 186.69 0)
+			(at 151.13 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8431,7 +8424,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 149.86 189.23 0)
+			(at 153.67 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8442,7 +8435,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 148.59 184.15 0)
+			(at 152.4 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8585,8 +8578,7 @@
 	)
 	(symbol
 		(lib_id "Potentiometer_Digital:MCP4451-xxxx-ST")
-		(at 92.71 203.2 0)
-		(mirror y)
+		(at 92.71 203.2 180)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8594,10 +8586,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a8e52dec-3194-4564-8a85-acf93a7a3933")
 		(property "Reference" "U3"
-			(at 86.36 201.9299 0)
+			(at 86.36 204.4701 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8608,7 +8599,7 @@
 			)
 		)
 		(property "Value" "MCP4451-104E"
-			(at 86.36 204.4699 0)
+			(at 86.36 201.9301 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8619,7 +8610,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 89.2302 208.1276 0)
+			(at 89.2302 198.2724 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8630,7 +8621,7 @@
 			)
 		)
 		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
-			(at 89.2302 210.6676 0)
+			(at 89.2302 195.7324 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8802,8 +8793,7 @@
 	)
 	(symbol
 		(lib_id "Potentiometer_Digital:MCP4451-xxxx-ST")
-		(at 96.52 73.66 0)
-		(mirror y)
+		(at 96.52 73.66 180)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8811,10 +8801,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "b398e8fa-47dc-4966-b459-bd0100d5d033")
 		(property "Reference" "U4"
-			(at 90.17 72.3899 0)
+			(at 90.17 74.9301 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8825,7 +8814,7 @@
 			)
 		)
 		(property "Value" "MCP4451-104E"
-			(at 90.17 74.9299 0)
+			(at 90.17 72.3901 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8836,7 +8825,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 93.0402 78.5876 0)
+			(at 93.0402 68.7324 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8847,7 +8836,7 @@
 			)
 		)
 		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
-			(at 93.0402 81.1276 0)
+			(at 93.0402 66.1924 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8939,7 +8928,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 152.4 54.61 0)
+		(at 148.59 184.15 0)
 		(mirror x)
 		(unit 2)
 		(body_style 1)
@@ -8950,7 +8939,7 @@
 		(dnp no)
 		(uuid "b3f9b5bc-bce5-4360-92f9-757e2b536809")
 		(property "Reference" "U2"
-			(at 152.4 64.77 0)
+			(at 148.59 194.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8960,7 +8949,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 152.4 62.23 0)
+			(at 148.59 191.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8970,7 +8959,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 151.13 57.15 0)
+			(at 147.32 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8981,7 +8970,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 153.67 59.69 0)
+			(at 149.86 189.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8992,7 +8981,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 152.4 54.61 0)
+			(at 148.59 184.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10043,8 +10032,7 @@
 	)
 	(symbol
 		(lib_id "Potentiometer_Digital:MCP4451-xxxx-ST")
-		(at 96.52 97.79 0)
-		(mirror y)
+		(at 96.52 97.79 180)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10052,10 +10040,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d29eebe5-bcd6-40e4-b5c3-0086abad7360")
 		(property "Reference" "U4"
-			(at 90.17 96.5199 0)
+			(at 90.17 99.0601 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10066,7 +10053,7 @@
 			)
 		)
 		(property "Value" "MCP4451-104E"
-			(at 90.17 99.0599 0)
+			(at 90.17 96.5201 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10077,7 +10064,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 93.0402 102.7176 0)
+			(at 93.0402 92.8624 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10088,7 +10075,7 @@
 			)
 		)
 		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
-			(at 93.0402 105.2576 0)
+			(at 93.0402 90.3224 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10479,8 +10466,7 @@
 	)
 	(symbol
 		(lib_id "Potentiometer_Digital:MCP4451-xxxx-ST")
-		(at 156.21 72.39 0)
-		(mirror y)
+		(at 97.79 43.18 180)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10490,7 +10476,7 @@
 		(dnp no)
 		(uuid "f28fafe2-8e85-4325-9c78-57d6af8a39c0")
 		(property "Reference" "U4"
-			(at 149.86 71.1199 0)
+			(at 91.44 44.4501 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10501,7 +10487,7 @@
 			)
 		)
 		(property "Value" "MCP4451-104E"
-			(at 149.86 73.6599 0)
+			(at 91.44 41.9101 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10512,7 +10498,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
-			(at 152.7302 77.3176 0)
+			(at 94.3102 38.2524 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10523,7 +10509,7 @@
 			)
 		)
 		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/22267A_MCP4431.pdf"
-			(at 152.7302 79.8576 0)
+			(at 94.3102 35.7124 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10534,7 +10520,7 @@
 			)
 		)
 		(property "Description" "Quad 8 Bit Digital Potentiometer, I²C, Volatile Memory, TSSOP-20"
-			(at 156.21 72.39 0)
+			(at 97.79 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
