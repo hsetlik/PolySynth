@@ -1465,10 +1465,16 @@
 		)
 	)
 	(junction
-		(at 91.948 73.406)
+		(at 91.44 95.25)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "11009bf8-a369-4025-b8ce-dd3136a200b4")
+		(uuid "0c3160cc-882f-4afd-8db2-815706c39b7d")
+	)
+	(junction
+		(at 166.878 77.978)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1793b87b-ddde-4a79-a113-fd490046a719")
 	)
 	(junction
 		(at 161.29 117.856)
@@ -1477,7 +1483,7 @@
 		(uuid "1bc4a1be-fe45-48a4-8ca5-fc92e20ffd8d")
 	)
 	(junction
-		(at 115.316 97.79)
+		(at 115.824 75.946)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "320fcbb4-2a09-4556-bbcb-3799bf7aa1e2")
@@ -1495,7 +1501,7 @@
 		(uuid "43e99dca-7429-41ef-9f03-92ad855e17ee")
 	)
 	(junction
-		(at 115.824 75.946)
+		(at 116.078 52.832)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "463a54fa-d985-405d-bae1-ccdc08361a14")
@@ -1504,13 +1510,7 @@
 		(at 93.218 28.448)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4e645f7d-e8ab-4baf-a3af-cce05c6dea0b")
-	)
-	(junction
-		(at 166.116 53.848)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "63894094-008f-4d27-8310-ae87f2ec1826")
+		(uuid "49f7e0aa-2440-4941-94e1-8752f3649bb6")
 	)
 	(junction
 		(at 27.432 91.694)
@@ -1525,31 +1525,31 @@
 		(uuid "98591a9a-55d3-4080-8c7e-d7bf3a0ddc16")
 	)
 	(junction
-		(at 190.754 80.518)
+		(at 189.992 56.388)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "99aeabf9-f96c-4087-82d5-4d0bc19e06e6")
 	)
 	(junction
-		(at 189.992 56.388)
+		(at 190.754 80.518)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a55b56a0-180f-4938-9565-269e71017a33")
 	)
 	(junction
-		(at 115.824 52.832)
+		(at 115.316 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b06fcbf6-c6a2-402f-a4f5-de57672a9ac2")
 	)
 	(junction
-		(at 166.878 77.978)
+		(at 166.116 53.848)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c1c0b00a-8d38-4736-b547-d00a29dc0e11")
 	)
 	(junction
-		(at 91.44 95.25)
+		(at 91.948 73.406)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "cdd75d13-f64c-48e2-bfd7-f87e412209c4")
@@ -1573,10 +1573,14 @@
 		(uuid "eb97b0b8-2efe-4927-8b7f-3a1af1611429")
 	)
 	(junction
-		(at 91.948 50.292)
+		(at 92.202 50.292)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f676f515-b389-4bd6-b00e-5f2e23313461")
+		(uuid "f4192afb-c19f-4a7c-ab9b-a29ae38e0e77")
+	)
+	(no_connect
+		(at 69.596 65.532)
+		(uuid "294b1e36-c268-4537-aa21-54a98c0d773f")
 	)
 	(no_connect
 		(at 179.07 115.316)
@@ -1594,7 +1598,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.212 83.058) (xy 172.212 90.17)
+			(xy 171.45 58.928) (xy 171.45 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1624,7 +1628,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.116 64.008) (xy 166.116 64.516)
+			(xy 166.878 88.138) (xy 166.878 88.646)
 		)
 		(stroke
 			(width 0)
@@ -1664,7 +1668,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.878 88.138) (xy 166.878 88.646)
+			(xy 166.116 64.008) (xy 166.116 64.516)
 		)
 		(stroke
 			(width 0)
@@ -1674,7 +1678,7 @@
 	)
 	(wire
 		(pts
-			(xy 192.786 56.388) (xy 189.992 56.388)
+			(xy 193.548 80.518) (xy 190.754 80.518)
 		)
 		(stroke
 			(width 0)
@@ -1704,7 +1708,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.282 55.372) (xy 97.282 62.484)
+			(xy 96.774 100.33) (xy 96.774 107.442)
 		)
 		(stroke
 			(width 0)
@@ -1714,7 +1718,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.992 66.04) (xy 189.992 56.388)
+			(xy 190.754 90.17) (xy 190.754 80.518)
 		)
 		(stroke
 			(width 0)
@@ -1724,7 +1728,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.948 83.566) (xy 91.948 84.074)
+			(xy 92.202 60.452) (xy 92.202 60.96)
 		)
 		(stroke
 			(width 0)
@@ -1764,7 +1768,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 97.79) (xy 115.316 97.79)
+			(xy 118.618 75.946) (xy 115.824 75.946)
 		)
 		(stroke
 			(width 0)
@@ -1794,7 +1798,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 66.04) (xy 189.992 66.04)
+			(xy 172.212 90.17) (xy 190.754 90.17)
 		)
 		(stroke
 			(width 0)
@@ -1804,7 +1808,7 @@
 	)
 	(wire
 		(pts
-			(xy 98.044 55.372) (xy 97.282 55.372)
+			(xy 97.536 100.33) (xy 96.774 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1814,7 +1818,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.548 80.518) (xy 190.754 80.518)
+			(xy 192.786 56.388) (xy 189.992 56.388)
 		)
 		(stroke
 			(width 0)
@@ -1824,7 +1828,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.212 90.17) (xy 190.754 90.17)
+			(xy 171.45 66.04) (xy 189.992 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1854,7 +1858,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.754 90.17) (xy 190.754 80.518)
+			(xy 189.992 66.04) (xy 189.992 56.388)
 		)
 		(stroke
 			(width 0)
@@ -1864,7 +1868,7 @@
 	)
 	(wire
 		(pts
-			(xy 112.776 97.79) (xy 115.316 97.79)
+			(xy 113.284 75.946) (xy 115.824 75.946)
 		)
 		(stroke
 			(width 0)
@@ -1914,7 +1918,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.282 85.598) (xy 115.824 85.598)
+			(xy 97.536 62.484) (xy 116.078 62.484)
 		)
 		(stroke
 			(width 0)
@@ -1964,7 +1968,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 58.928) (xy 171.45 66.04)
+			(xy 172.212 83.058) (xy 172.212 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2034,7 +2038,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.282 62.484) (xy 115.824 62.484)
+			(xy 96.774 107.442) (xy 115.316 107.442)
 		)
 		(stroke
 			(width 0)
@@ -2054,7 +2058,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 97.79) (xy 91.44 95.25)
+			(xy 91.948 75.946) (xy 91.948 73.406)
 		)
 		(stroke
 			(width 0)
@@ -2114,7 +2118,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.284 75.946) (xy 115.824 75.946)
+			(xy 113.538 52.832) (xy 116.078 52.832)
 		)
 		(stroke
 			(width 0)
@@ -2124,7 +2128,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.212 58.928) (xy 171.45 58.928)
+			(xy 172.974 83.058) (xy 172.212 83.058)
 		)
 		(stroke
 			(width 0)
@@ -2174,7 +2178,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.116 56.388) (xy 166.116 53.848)
+			(xy 166.878 80.518) (xy 166.878 77.978)
 		)
 		(stroke
 			(width 0)
@@ -2214,7 +2218,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.878 80.518) (xy 166.878 77.978)
+			(xy 166.116 56.388) (xy 166.116 53.848)
 		)
 		(stroke
 			(width 0)
@@ -2234,7 +2238,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.878 77.978) (xy 172.974 77.978)
+			(xy 166.116 53.848) (xy 172.212 53.848)
 		)
 		(stroke
 			(width 0)
@@ -2274,7 +2278,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.774 100.33) (xy 96.774 107.442)
+			(xy 97.282 78.486) (xy 97.282 85.598)
 		)
 		(stroke
 			(width 0)
@@ -2304,7 +2308,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.974 83.058) (xy 172.212 83.058)
+			(xy 172.212 58.928) (xy 171.45 58.928)
 		)
 		(stroke
 			(width 0)
@@ -2334,7 +2338,7 @@
 	)
 	(wire
 		(pts
-			(xy 98.044 78.486) (xy 97.282 78.486)
+			(xy 98.298 55.372) (xy 97.536 55.372)
 		)
 		(stroke
 			(width 0)
@@ -2354,17 +2358,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.948 75.946) (xy 91.948 73.406)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "acac2d93-6656-4cb4-9b7c-34ecf77d2bb8")
-	)
-	(wire
-		(pts
-			(xy 97.536 100.33) (xy 96.774 100.33)
+			(xy 98.044 78.486) (xy 97.282 78.486)
 		)
 		(stroke
 			(width 0)
@@ -2384,7 +2378,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.284 52.832) (xy 115.824 52.832)
+			(xy 112.776 97.79) (xy 115.316 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2394,7 +2388,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.618 75.946) (xy 115.824 75.946)
+			(xy 118.872 52.832) (xy 116.078 52.832)
 		)
 		(stroke
 			(width 0)
@@ -2404,7 +2398,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.824 85.598) (xy 115.824 75.946)
+			(xy 116.078 62.484) (xy 116.078 52.832)
 		)
 		(stroke
 			(width 0)
@@ -2414,7 +2408,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.948 73.406) (xy 98.044 73.406)
+			(xy 92.202 50.292) (xy 98.298 50.292)
 		)
 		(stroke
 			(width 0)
@@ -2424,7 +2418,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 95.25) (xy 97.536 95.25)
+			(xy 91.948 73.406) (xy 98.044 73.406)
 		)
 		(stroke
 			(width 0)
@@ -2474,7 +2468,7 @@
 	)
 	(wire
 		(pts
-			(xy 188.214 80.518) (xy 190.754 80.518)
+			(xy 187.452 56.388) (xy 189.992 56.388)
 		)
 		(stroke
 			(width 0)
@@ -2484,7 +2478,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.116 53.848) (xy 172.212 53.848)
+			(xy 166.878 77.978) (xy 172.974 77.978)
 		)
 		(stroke
 			(width 0)
@@ -2504,7 +2498,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.452 56.388) (xy 189.992 56.388)
+			(xy 188.214 80.518) (xy 190.754 80.518)
 		)
 		(stroke
 			(width 0)
@@ -2514,13 +2508,23 @@
 	)
 	(wire
 		(pts
-			(xy 115.824 62.484) (xy 115.824 52.832)
+			(xy 115.316 107.442) (xy 115.316 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cf24abe4-3f48-41b5-a1e0-98eff461523f")
+	)
+	(wire
+		(pts
+			(xy 69.596 50.292) (xy 92.202 50.292)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfd57918-ea1d-417b-bfdd-f6f968eb8684")
 	)
 	(wire
 		(pts
@@ -2554,7 +2558,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.774 107.442) (xy 115.316 107.442)
+			(xy 97.282 85.598) (xy 115.824 85.598)
 		)
 		(stroke
 			(width 0)
@@ -2574,7 +2578,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.282 78.486) (xy 97.282 85.598)
+			(xy 97.536 55.372) (xy 97.536 62.484)
 		)
 		(stroke
 			(width 0)
@@ -2604,7 +2608,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.948 52.832) (xy 91.948 50.292)
+			(xy 91.44 97.79) (xy 91.44 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2614,7 +2618,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.948 60.452) (xy 91.948 60.96)
+			(xy 91.44 105.41) (xy 91.44 105.918)
 		)
 		(stroke
 			(width 0)
@@ -2624,7 +2628,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 105.41) (xy 91.44 105.918)
+			(xy 91.948 83.566) (xy 91.948 84.074)
 		)
 		(stroke
 			(width 0)
@@ -2641,6 +2645,16 @@
 			(type default)
 		)
 		(uuid "e88f7b5a-d358-4bfc-94b7-b8058bdfdac2")
+	)
+	(wire
+		(pts
+			(xy 92.202 50.292) (xy 92.202 52.832)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8edda00-4613-45b7-aa19-9306b719db1b")
 	)
 	(wire
 		(pts
@@ -2674,7 +2688,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.316 107.442) (xy 115.316 97.79)
+			(xy 115.824 85.598) (xy 115.824 75.946)
 		)
 		(stroke
 			(width 0)
@@ -2704,7 +2718,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.948 50.292) (xy 98.044 50.292)
+			(xy 91.44 95.25) (xy 97.536 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2734,16 +2748,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.596 50.292) (xy 91.948 50.292)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ff3185ac-4e72-4670-9e9e-46daabb401ce")
-	)
-	(wire
-		(pts
 			(xy 45.974 55.372) (xy 51.816 55.372)
 		)
 		(stroke
@@ -2754,7 +2758,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.618 52.832) (xy 115.824 52.832)
+			(xy 118.11 97.79) (xy 115.316 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2764,7 +2768,7 @@
 	)
 	(global_label "RES_CV"
 		(shape output)
-		(at 192.786 56.388 0)
+		(at 193.548 80.518 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2774,7 +2778,7 @@
 		)
 		(uuid "23829b53-0a18-403a-b363-33afd7d9637e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 202.7259 56.388 0)
+			(at 203.4879 80.518 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2788,7 +2792,7 @@
 	)
 	(global_label "VCA_CV"
 		(shape output)
-		(at 193.548 80.518 0)
+		(at 192.786 56.388 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2798,7 +2802,7 @@
 		)
 		(uuid "24025ba2-da2c-4d02-8d8d-cd3d7e134880")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 203.3066 80.518 0)
+			(at 202.5446 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2836,7 +2840,7 @@
 	)
 	(global_label "AMP2"
 		(shape output)
-		(at 118.618 52.832 0)
+		(at 119.888 30.988 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2846,7 +2850,7 @@
 		)
 		(uuid "44184067-bbf6-47f1-96ee-cd3bb82bb410")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 126.6227 52.832 0)
+			(at 127.8927 30.988 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3004,7 +3008,7 @@
 	)
 	(global_label "AMP1"
 		(shape output)
-		(at 119.888 30.988 0)
+		(at 118.872 52.832 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -3014,7 +3018,7 @@
 		)
 		(uuid "e1c8e000-badb-4a4d-b4e5-f6397fbf012a")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 127.8927 30.988 0)
+			(at 126.8767 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3052,7 +3056,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 166.116 64.516 0)
+		(at 166.878 88.646 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3063,7 +3067,7 @@
 		(fields_autoplaced yes)
 		(uuid "01e4ae99-14a8-4f9b-ae6b-78d47731ac77")
 		(property "Reference" "#PWR0122"
-			(at 166.116 70.866 0)
+			(at 166.878 94.996 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3074,7 +3078,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 166.116 68.326 0)
+			(at 166.878 92.456 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3085,7 +3089,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 166.116 64.516 0)
+			(at 166.878 88.646 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3096,7 +3100,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.116 64.516 0)
+			(at 166.878 88.646 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3107,7 +3111,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 166.116 64.516 0)
+			(at 166.878 88.646 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3406,7 +3410,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 180.594 80.518 0)
+		(at 179.832 56.388 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3417,7 +3421,7 @@
 		(fields_autoplaced yes)
 		(uuid "18853245-d119-413c-8aea-dc3c9baa2255")
 		(property "Reference" "U15"
-			(at 180.594 70.104 0)
+			(at 179.832 45.974 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3427,7 +3431,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 180.594 72.644 0)
+			(at 179.832 48.514 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3437,7 +3441,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 179.324 77.978 0)
+			(at 178.562 53.848 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3448,7 +3452,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 181.864 75.438 0)
+			(at 181.102 51.308 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3459,7 +3463,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 180.594 80.518 0)
+			(at 179.832 56.388 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3604,7 +3608,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.948 84.074 0)
+		(at 92.202 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3615,7 +3619,7 @@
 		(fields_autoplaced yes)
 		(uuid "22dfdd0a-f96b-4e9a-9bea-cbba45f86881")
 		(property "Reference" "#PWR0119"
-			(at 91.948 90.424 0)
+			(at 92.202 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3626,7 +3630,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.948 87.884 0)
+			(at 92.202 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3637,7 +3641,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.948 84.074 0)
+			(at 92.202 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3648,7 +3652,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.948 84.074 0)
+			(at 92.202 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3659,7 +3663,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.948 84.074 0)
+			(at 92.202 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3761,7 +3765,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.948 60.96 0)
+		(at 91.44 105.918 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3772,7 +3776,7 @@
 		(fields_autoplaced yes)
 		(uuid "2e159513-de0e-4603-9689-99a2409aed0c")
 		(property "Reference" "#PWR0118"
-			(at 91.948 67.31 0)
+			(at 91.44 112.268 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3783,7 +3787,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.948 64.77 0)
+			(at 91.44 109.728 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3794,7 +3798,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.948 60.96 0)
+			(at 91.44 105.918 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3805,7 +3809,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.948 60.96 0)
+			(at 91.44 105.918 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3816,7 +3820,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.948 60.96 0)
+			(at 91.44 105.918 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4121,7 +4125,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 105.664 52.832 0)
+		(at 105.156 97.79 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4132,7 +4136,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e783c08-8975-4e31-a3a0-ea43ff0c1472")
 		(property "Reference" "U14"
-			(at 105.664 42.926 0)
+			(at 105.156 87.884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4142,7 +4146,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 105.664 45.466 0)
+			(at 105.156 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4152,7 +4156,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 104.394 50.292 0)
+			(at 103.886 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4163,7 +4167,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 106.934 47.752 0)
+			(at 106.426 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4174,7 +4178,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 105.664 52.832 0)
+			(at 105.156 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4237,7 +4241,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 91.948 79.756 0)
+		(at 92.202 56.642 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4248,7 +4252,7 @@
 		(fields_autoplaced yes)
 		(uuid "43ef36f3-062a-4697-b72f-f97ee4055054")
 		(property "Reference" "C39"
-			(at 88.392 78.4859 0)
+			(at 88.646 55.3719 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4259,7 +4263,7 @@
 			)
 		)
 		(property "Value" "4n7"
-			(at 88.392 81.0259 0)
+			(at 88.646 57.9119 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4270,7 +4274,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 92.9132 83.566 0)
+			(at 93.1672 60.452 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4281,7 +4285,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.948 79.756 0)
+			(at 92.202 56.642 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4292,7 +4296,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 91.948 79.756 0)
+			(at 92.202 56.642 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4477,7 +4481,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 179.832 56.388 0)
+		(at 180.594 80.518 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4488,7 +4492,7 @@
 		(fields_autoplaced yes)
 		(uuid "63d2cc57-e883-4f36-b3af-f2c2b6e8b433")
 		(property "Reference" "U15"
-			(at 179.832 46.482 0)
+			(at 180.594 70.612 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4498,7 +4502,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 179.832 49.022 0)
+			(at 180.594 73.152 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4508,7 +4512,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 178.562 53.848 0)
+			(at 179.324 77.978 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4519,7 +4523,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 181.102 51.308 0)
+			(at 181.864 75.438 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4530,7 +4534,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 179.832 56.388 0)
+			(at 180.594 80.518 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4593,7 +4597,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 91.948 56.642 0)
+		(at 91.44 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4604,7 +4608,7 @@
 		(fields_autoplaced yes)
 		(uuid "65c6587a-f63f-4941-ae74-9a3de63aa12d")
 		(property "Reference" "C38"
-			(at 88.392 55.3719 0)
+			(at 87.884 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4615,7 +4619,7 @@
 			)
 		)
 		(property "Value" "4n7"
-			(at 88.392 57.9119 0)
+			(at 87.884 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4626,7 +4630,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 92.9132 60.452 0)
+			(at 92.4052 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4637,7 +4641,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.948 56.642 0)
+			(at 91.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4648,7 +4652,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 91.948 56.642 0)
+			(at 91.44 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4754,7 +4758,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 105.664 75.946 0)
+		(at 105.918 52.832 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4765,7 +4769,7 @@
 		(fields_autoplaced yes)
 		(uuid "812d2a7f-6454-479f-8b50-efbc18b17ea1")
 		(property "Reference" "U14"
-			(at 105.664 65.532 0)
+			(at 105.918 42.418 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4775,7 +4779,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 105.664 68.072 0)
+			(at 105.918 44.958 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4785,7 +4789,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 104.394 73.406 0)
+			(at 104.648 50.292 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4796,7 +4800,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 106.934 70.866 0)
+			(at 107.188 47.752 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4807,7 +4811,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 105.664 75.946 0)
+			(at 105.918 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5424,7 +5428,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 166.116 60.198 0)
+		(at 166.878 84.328 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5435,7 +5439,7 @@
 		(fields_autoplaced yes)
 		(uuid "a3168b61-6d85-495a-9bd9-3b1f6be604b1")
 		(property "Reference" "C42"
-			(at 162.56 58.9279 0)
+			(at 163.322 83.0579 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5446,7 +5450,7 @@
 			)
 		)
 		(property "Value" "4n7"
-			(at 162.56 61.4679 0)
+			(at 163.322 85.5979 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5457,7 +5461,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 167.0812 64.008 0)
+			(at 167.8432 88.138 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5468,7 +5472,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.116 60.198 0)
+			(at 166.878 84.328 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5479,7 +5483,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 166.116 60.198 0)
+			(at 166.878 84.328 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5506,7 +5510,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.44 105.918 0)
+		(at 91.948 84.074 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5517,7 +5521,7 @@
 		(fields_autoplaced yes)
 		(uuid "a53e4997-517f-4da9-b057-2b922a44ca83")
 		(property "Reference" "#PWR0120"
-			(at 91.44 112.268 0)
+			(at 91.948 90.424 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5528,7 +5532,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.44 109.728 0)
+			(at 91.948 87.884 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5539,7 +5543,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 105.918 0)
+			(at 91.948 84.074 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5550,7 +5554,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 105.918 0)
+			(at 91.948 84.074 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5561,7 +5565,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 105.918 0)
+			(at 91.948 84.074 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5741,7 +5745,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 91.44 101.6 0)
+		(at 91.948 79.756 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5752,7 +5756,7 @@
 		(fields_autoplaced yes)
 		(uuid "b221a55d-ccdd-42ea-b2ef-3e9ce9e6fdcd")
 		(property "Reference" "C40"
-			(at 87.884 100.3299 0)
+			(at 88.392 78.4859 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5763,7 +5767,7 @@
 			)
 		)
 		(property "Value" "4n7"
-			(at 87.884 102.8699 0)
+			(at 88.392 81.0259 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5774,7 +5778,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 92.4052 105.41 0)
+			(at 92.9132 83.566 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5785,7 +5789,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 101.6 0)
+			(at 91.948 79.756 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5796,7 +5800,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 91.44 101.6 0)
+			(at 91.948 79.756 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6139,7 +6143,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 166.878 88.646 0)
+		(at 166.116 64.516 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6150,7 +6154,7 @@
 		(fields_autoplaced yes)
 		(uuid "e418f5d8-c964-4c07-8728-01403da23eb2")
 		(property "Reference" "#PWR0123"
-			(at 166.878 94.996 0)
+			(at 166.116 70.866 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6161,7 +6165,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 166.878 92.456 0)
+			(at 166.116 68.326 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6172,7 +6176,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 166.878 88.646 0)
+			(at 166.116 64.516 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6183,7 +6187,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.878 88.646 0)
+			(at 166.116 64.516 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6194,7 +6198,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 166.878 88.646 0)
+			(at 166.116 64.516 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6300,7 +6304,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 166.878 84.328 0)
+		(at 166.116 60.198 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6311,7 +6315,7 @@
 		(fields_autoplaced yes)
 		(uuid "f4af6bbd-0474-4639-a94c-61c4912a84ea")
 		(property "Reference" "C43"
-			(at 163.322 83.0579 0)
+			(at 162.56 58.9279 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6322,7 +6326,7 @@
 			)
 		)
 		(property "Value" "4n7"
-			(at 163.322 85.5979 0)
+			(at 162.56 61.4679 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6333,7 +6337,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 167.8432 88.138 0)
+			(at 167.0812 64.008 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6344,7 +6348,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.878 84.328 0)
+			(at 166.116 60.198 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6355,7 +6359,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 166.878 84.328 0)
+			(at 166.116 60.198 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6382,7 +6386,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 105.156 97.79 0)
+		(at 105.664 75.946 0)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6393,7 +6397,7 @@
 		(fields_autoplaced yes)
 		(uuid "f6597b7c-6412-41e5-9c47-bb4baa7af388")
 		(property "Reference" "U14"
-			(at 105.156 87.63 0)
+			(at 105.664 65.786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6403,7 +6407,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 105.156 90.17 0)
+			(at 105.664 68.326 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6413,7 +6417,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 103.886 95.25 0)
+			(at 104.394 73.406 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6424,7 +6428,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 106.426 92.71 0)
+			(at 106.934 70.866 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6435,7 +6439,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 105.156 97.79 0)
+			(at 105.664 75.946 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
