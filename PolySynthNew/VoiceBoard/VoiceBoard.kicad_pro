@@ -847,7 +847,7 @@
         "uuid": "13e0b5b9-8087-44b1-9a4a-b13c05970192"
       }
     ],
-    "used_designators": "U13",
+    "used_designators": "C44-45,#PWR125-128,U7,U13,U16",
     "variants": []
   },
   "sheets": [
