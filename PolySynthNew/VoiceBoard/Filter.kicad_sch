@@ -8297,7 +8297,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 257.048 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -9329,7 +9329,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 176.022 260.35 90)
 			(hide yes)
 			(show_name no)
@@ -9571,7 +9571,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 240.284 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -9897,7 +9897,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 153.162 237.49 90)
 			(hide yes)
 			(show_name no)
@@ -10096,7 +10096,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 130.556 248.412 90)
 			(hide yes)
 			(show_name no)
@@ -10178,7 +10178,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 204.724 130.81 90)
 			(hide yes)
 			(show_name no)
@@ -10502,7 +10502,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 117.094 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -11733,7 +11733,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 203.708 261.874 90)
 			(hide yes)
 			(show_name no)
@@ -12223,7 +12223,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 214.884 51.562 90)
 			(hide yes)
 			(show_name no)
@@ -14732,7 +14732,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 132.334 51.562 90)
 			(hide yes)
 			(show_name no)
@@ -14782,7 +14782,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 348.742 47.752 180)
+		(at 51.816 251.968 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14792,7 +14792,7 @@
 		(dnp no)
 		(uuid "9fc3749f-a300-42e0-ae74-7a40da26fb01")
 		(property "Reference" "U9"
-			(at 348.742 57.404 0)
+			(at 51.816 242.316 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14802,7 +14802,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 348.742 54.864 0)
+			(at 51.816 244.856 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14812,7 +14812,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 350.012 50.292 0)
+			(at 50.546 249.428 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14823,7 +14823,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 347.472 52.832 0)
+			(at 53.086 246.888 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14834,7 +14834,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 348.742 47.752 0)
+			(at 51.816 251.968 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15093,7 +15093,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 112.522 84.836 90)
 			(hide yes)
 			(show_name no)
@@ -15175,7 +15175,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 246.888 127 90)
 			(hide yes)
 			(show_name no)
@@ -15501,7 +15501,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 179.324 84.582 90)
 			(hide yes)
 			(show_name no)
@@ -16148,7 +16148,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 95.25 74.422 90)
 			(hide yes)
 			(show_name no)
@@ -17781,7 +17781,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 51.816 251.968 0)
+		(at 348.742 47.752 180)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17791,7 +17791,7 @@
 		(dnp no)
 		(uuid "ccc54e3e-c04c-436a-868b-4a5dc520dfd1")
 		(property "Reference" "U9"
-			(at 51.816 241.3 0)
+			(at 348.742 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17801,7 +17801,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 51.816 243.84 0)
+			(at 348.742 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17811,7 +17811,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 50.546 249.428 0)
+			(at 350.012 50.292 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17822,7 +17822,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 53.086 246.888 0)
+			(at 347.472 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17833,7 +17833,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 51.816 251.968 0)
+			(at 348.742 47.752 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19999,7 +19999,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 167.132 133.35 90)
 			(hide yes)
 			(show_name no)
@@ -20804,7 +20804,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 192.024 68.58 90)
 			(hide yes)
 			(show_name no)
