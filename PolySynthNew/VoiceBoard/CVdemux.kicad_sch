@@ -4758,7 +4758,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 105.918 52.832 0)
+		(at 105.664 75.946 0)
 		(unit 3)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4769,7 +4769,7 @@
 		(fields_autoplaced yes)
 		(uuid "812d2a7f-6454-479f-8b50-efbc18b17ea1")
 		(property "Reference" "U14"
-			(at 105.918 42.418 0)
+			(at 105.664 65.532 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4779,7 +4779,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 105.918 44.958 0)
+			(at 105.664 68.072 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4789,7 +4789,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 104.648 50.292 0)
+			(at 104.394 73.406 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4800,7 +4800,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 107.188 47.752 0)
+			(at 106.934 70.866 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4811,7 +4811,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 105.918 52.832 0)
+			(at 105.664 75.946 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6386,7 +6386,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:TL084")
-		(at 105.664 75.946 0)
+		(at 105.918 52.832 0)
 		(unit 4)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6397,7 +6397,7 @@
 		(fields_autoplaced yes)
 		(uuid "f6597b7c-6412-41e5-9c47-bb4baa7af388")
 		(property "Reference" "U14"
-			(at 105.664 65.786 0)
+			(at 105.918 42.672 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6407,7 +6407,7 @@
 			)
 		)
 		(property "Value" "TL084"
-			(at 105.664 68.326 0)
+			(at 105.918 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6417,7 +6417,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
-			(at 104.394 73.406 0)
+			(at 104.648 50.292 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6428,7 +6428,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tl081.pdf"
-			(at 106.934 70.866 0)
+			(at 107.188 47.752 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6439,7 +6439,7 @@
 			)
 		)
 		(property "Description" "Quad JFET-Input Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
-			(at 105.664 75.946 0)
+			(at 105.918 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
