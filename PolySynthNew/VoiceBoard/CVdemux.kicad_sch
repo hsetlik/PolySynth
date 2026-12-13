@@ -5093,7 +5093,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 18.288 99.3139 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5104,7 +5104,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 22.8092 101.854 0)
 			(hide yes)
 			(show_name no)
@@ -5966,7 +5966,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 42.164 99.0599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5977,7 +5977,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 46.6852 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -6243,7 +6243,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 49.276 35.8139 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6254,7 +6254,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 53.7972 38.354 0)
 			(hide yes)
 			(show_name no)

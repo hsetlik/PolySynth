@@ -5001,7 +5001,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 350.774 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5012,7 +5012,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 355.2952 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6688,28 +6688,28 @@
 			)
 		)
 		(pin "8"
-			(uuid "2c412c58-0745-42c2-970c-ea38bc0b1907")
+			(uuid "2c412c58-0745-42c2-970c-ea38bc0b1908")
 		)
 		(pin "6"
-			(uuid "bec0b19b-4bd1-4387-b91c-aa56c8211867")
+			(uuid "bec0b19b-4bd1-4387-b91c-aa56c8211868")
 		)
 		(pin "2"
-			(uuid "8af4b528-c46c-49cc-9c15-04d3636a851a")
+			(uuid "8af4b528-c46c-49cc-9c15-04d3636a851b")
 		)
 		(pin "7"
-			(uuid "2e7c9eb4-26b3-44d1-baeb-1fa0fe9d056e")
+			(uuid "2e7c9eb4-26b3-44d1-baeb-1fa0fe9d056f")
 		)
 		(pin "4"
-			(uuid "c27110c9-94ba-4ee3-afcc-852b39961655")
+			(uuid "c27110c9-94ba-4ee3-afcc-852b39961656")
 		)
 		(pin "3"
-			(uuid "3914937d-7eb3-4596-bdb6-2e3e622b3d77")
+			(uuid "3914937d-7eb3-4596-bdb6-2e3e622b3d78")
 		)
 		(pin "1"
-			(uuid "bccf996d-2d86-4779-81ad-e781681f2426")
+			(uuid "bccf996d-2d86-4779-81ad-e781681f2427")
 		)
 		(pin "5"
-			(uuid "8cf9d744-6d36-47b7-95c5-3d9d32525e02")
+			(uuid "8cf9d744-6d36-47b7-95c5-3d9d32525e03")
 		)
 		(instances
 			(project "VoiceBoard"
@@ -7706,7 +7706,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 310.134 97.2819 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7717,7 +7717,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 314.6552 99.822 0)
 			(hide yes)
 			(show_name no)
@@ -8025,7 +8025,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 330.2 97.5359 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8036,7 +8036,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 334.4672 100.076 0)
 			(hide yes)
 			(show_name no)
@@ -8429,7 +8429,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 330.2 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8440,7 +8440,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 334.2132 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -10620,7 +10620,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 350.52 113.2839 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10631,7 +10631,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 355.0412 115.824 0)
 			(hide yes)
 			(show_name no)
@@ -12245,28 +12245,28 @@
 			)
 		)
 		(pin "8"
-			(uuid "2c412c58-0745-42c2-970c-ea38bc0b1907")
+			(uuid "2c412c58-0745-42c2-970c-ea38bc0b1909")
 		)
 		(pin "6"
-			(uuid "bec0b19b-4bd1-4387-b91c-aa56c8211867")
+			(uuid "bec0b19b-4bd1-4387-b91c-aa56c8211869")
 		)
 		(pin "2"
-			(uuid "8af4b528-c46c-49cc-9c15-04d3636a851a")
+			(uuid "8af4b528-c46c-49cc-9c15-04d3636a851c")
 		)
 		(pin "7"
-			(uuid "2e7c9eb4-26b3-44d1-baeb-1fa0fe9d056e")
+			(uuid "2e7c9eb4-26b3-44d1-baeb-1fa0fe9d0570")
 		)
 		(pin "4"
-			(uuid "c27110c9-94ba-4ee3-afcc-852b39961655")
+			(uuid "c27110c9-94ba-4ee3-afcc-852b39961657")
 		)
 		(pin "3"
-			(uuid "3914937d-7eb3-4596-bdb6-2e3e622b3d77")
+			(uuid "3914937d-7eb3-4596-bdb6-2e3e622b3d79")
 		)
 		(pin "1"
-			(uuid "bccf996d-2d86-4779-81ad-e781681f2426")
+			(uuid "bccf996d-2d86-4779-81ad-e781681f2428")
 		)
 		(pin "5"
-			(uuid "8cf9d744-6d36-47b7-95c5-3d9d32525e02")
+			(uuid "8cf9d744-6d36-47b7-95c5-3d9d32525e04")
 		)
 		(instances
 			(project "VoiceBoard"
@@ -12656,7 +12656,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 309.88 114.0459 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12667,7 +12667,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 314.4012 116.586 0)
 			(hide yes)
 			(show_name no)

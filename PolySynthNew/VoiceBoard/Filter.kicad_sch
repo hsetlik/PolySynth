@@ -9478,7 +9478,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 75.438 182.1179 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9489,7 +9489,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 79.9592 184.658 0)
 			(hide yes)
 			(show_name no)
@@ -10409,7 +10409,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 104.394 141.2239 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10420,7 +10420,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 108.9152 143.764 0)
 			(hide yes)
 			(show_name no)
@@ -11640,7 +11640,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 44.45 142.7479 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11651,7 +11651,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 48.9712 145.288 0)
 			(hide yes)
 			(show_name no)
@@ -11804,7 +11804,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 104.648 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11815,7 +11815,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 109.1692 127 0)
 			(hide yes)
 			(show_name no)
@@ -13177,28 +13177,28 @@
 			)
 		)
 		(pin "1"
-			(uuid "ba3fe5d3-4f35-43bb-a734-dbc79d7c6916")
+			(uuid "ba3fe5d3-4f35-43bb-a734-dbc79d7c6917")
 		)
 		(pin "2"
-			(uuid "5a5c7b9b-0339-4efe-b362-5173d1380c84")
+			(uuid "5a5c7b9b-0339-4efe-b362-5173d1380c85")
 		)
 		(pin "3"
-			(uuid "c83b8cd1-712f-4df8-9b23-92742512daea")
+			(uuid "c83b8cd1-712f-4df8-9b23-92742512daeb")
 		)
 		(pin "5"
-			(uuid "c2eccd08-d18d-4087-8e77-88de6ab01849")
+			(uuid "c2eccd08-d18d-4087-8e77-88de6ab0184a")
 		)
 		(pin "6"
-			(uuid "d0a40235-64f2-491d-9df1-52653a88b50e")
+			(uuid "d0a40235-64f2-491d-9df1-52653a88b50f")
 		)
 		(pin "7"
-			(uuid "39041d1a-86da-4df0-af25-c77f3ed41e83")
+			(uuid "39041d1a-86da-4df0-af25-c77f3ed41e84")
 		)
 		(pin "4"
-			(uuid "3ad971d5-3dd5-4482-a516-6bd2ab6bdb95")
+			(uuid "3ad971d5-3dd5-4482-a516-6bd2ab6bdb96")
 		)
 		(pin "8"
-			(uuid "8e8c79f0-8dc7-4554-86a9-d1afb833b98e")
+			(uuid "8e8c79f0-8dc7-4554-86a9-d1afb833b98f")
 		)
 		(instances
 			(project "VoiceBoard"
@@ -13589,7 +13589,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 73.66 141.2239 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13600,7 +13600,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 78.1812 143.764 0)
 			(hide yes)
 			(show_name no)
@@ -14318,7 +14318,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 20.574 125.9839 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14329,7 +14329,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 25.0952 128.524 0)
 			(hide yes)
 			(show_name no)
@@ -14918,7 +14918,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 44.704 125.9839 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14929,7 +14929,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 49.2252 128.524 0)
 			(hide yes)
 			(show_name no)
@@ -16264,28 +16264,28 @@
 			)
 		)
 		(pin "1"
-			(uuid "ba3fe5d3-4f35-43bb-a734-dbc79d7c6916")
+			(uuid "ba3fe5d3-4f35-43bb-a734-dbc79d7c6918")
 		)
 		(pin "2"
-			(uuid "5a5c7b9b-0339-4efe-b362-5173d1380c84")
+			(uuid "5a5c7b9b-0339-4efe-b362-5173d1380c86")
 		)
 		(pin "3"
-			(uuid "c83b8cd1-712f-4df8-9b23-92742512daea")
+			(uuid "c83b8cd1-712f-4df8-9b23-92742512daec")
 		)
 		(pin "5"
-			(uuid "c2eccd08-d18d-4087-8e77-88de6ab01849")
+			(uuid "c2eccd08-d18d-4087-8e77-88de6ab0184b")
 		)
 		(pin "6"
-			(uuid "d0a40235-64f2-491d-9df1-52653a88b50e")
+			(uuid "d0a40235-64f2-491d-9df1-52653a88b510")
 		)
 		(pin "7"
-			(uuid "39041d1a-86da-4df0-af25-c77f3ed41e83")
+			(uuid "39041d1a-86da-4df0-af25-c77f3ed41e85")
 		)
 		(pin "4"
-			(uuid "3ad971d5-3dd5-4482-a516-6bd2ab6bdb95")
+			(uuid "3ad971d5-3dd5-4482-a516-6bd2ab6bdb97")
 		)
 		(pin "8"
-			(uuid "8e8c79f0-8dc7-4554-86a9-d1afb833b98e")
+			(uuid "8e8c79f0-8dc7-4554-86a9-d1afb833b990")
 		)
 		(instances
 			(project "VoiceBoard"
@@ -18401,7 +18401,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 73.914 124.4599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18412,7 +18412,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 78.4352 127 0)
 			(hide yes)
 			(show_name no)
@@ -19342,7 +19342,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 75.692 165.3539 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19353,7 +19353,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 80.2132 167.894 0)
 			(hide yes)
 			(show_name no)
@@ -19908,7 +19908,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "100n"
 			(at 20.32 142.7479 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19919,7 +19919,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 24.8412 145.288 0)
 			(hide yes)
 			(show_name no)
