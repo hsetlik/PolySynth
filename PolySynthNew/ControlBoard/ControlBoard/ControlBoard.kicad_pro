@@ -416,7 +416,7 @@
         "uuid": "7de0c32b-3a4c-4050-8556-af415c2d422f"
       }
     ],
-    "used_designators": "R3,#PWR3",
+    "used_designators": "#PWR4-95,R4-56,SW1-38",
     "variants": []
   },
   "sheets": [
@@ -427,6 +427,10 @@
     [
       "669341bf-29cd-4b7c-ab91-902fda904514",
       "MCU"
+    ],
+    [
+      "d28866c3-8e66-4aac-a131-0af314a58d53",
+      "Controls"
     ]
   ],
   "text_variables": {},
