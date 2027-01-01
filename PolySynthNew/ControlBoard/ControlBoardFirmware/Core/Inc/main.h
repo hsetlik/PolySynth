@@ -61,22 +61,36 @@ void Error_Handler(void);
 /* Private defines -----------------------------------------------------------*/
 #define UI_TX_Pin GPIO_PIN_2
 #define UI_TX_GPIO_Port GPIOA
-#define UI_TXA3_Pin GPIO_PIN_3
-#define UI_TXA3_GPIO_Port GPIOA
-#define DISP_CS_Pin GPIO_PIN_4
-#define DISP_CS_GPIO_Port GPIOA
-#define DISP_SCK_Pin GPIO_PIN_5
-#define DISP_SCK_GPIO_Port GPIOA
-#define DISP_BKLT_Pin GPIO_PIN_6
-#define DISP_BKLT_GPIO_Port GPIOA
-#define DISP_MOSI_Pin GPIO_PIN_7
-#define DISP_MOSI_GPIO_Port GPIOA
-#define DISP_DC_Pin GPIO_PIN_4
-#define DISP_DC_GPIO_Port GPIOC
-#define DISP_RST_Pin GPIO_PIN_5
-#define DISP_RST_GPIO_Port GPIOC
+#define UI_RX_Pin GPIO_PIN_3
+#define UI_RX_GPIO_Port GPIOA
+#define LED_LATCH_Pin GPIO_PIN_4
+#define LED_LATCH_GPIO_Port GPIOA
+#define LED_SCK_Pin GPIO_PIN_5
+#define LED_SCK_GPIO_Port GPIOA
+#define LED_DATA_Pin GPIO_PIN_7
+#define LED_DATA_GPIO_Port GPIOA
+#define LED_NRST_Pin GPIO_PIN_4
+#define LED_NRST_GPIO_Port GPIOC
+#define INPUT_LATCH_Pin GPIO_PIN_12
+#define INPUT_LATCH_GPIO_Port GPIOB
+#define INPUT_SCK_Pin GPIO_PIN_13
+#define INPUT_SCK_GPIO_Port GPIOB
+#define INPUT_MISO_Pin GPIO_PIN_14
+#define INPUT_MISO_GPIO_Port GPIOB
 #define RGB_DATA_Pin GPIO_PIN_9
 #define RGB_DATA_GPIO_Port GPIOA
+#define DISP_CS_Pin GPIO_PIN_15
+#define DISP_CS_GPIO_Port GPIOA
+#define DISP_SCK_Pin GPIO_PIN_10
+#define DISP_SCK_GPIO_Port GPIOC
+#define DISP_MOSI_Pin GPIO_PIN_12
+#define DISP_MOSI_GPIO_Port GPIOC
+#define DISP_RST_Pin GPIO_PIN_2
+#define DISP_RST_GPIO_Port GPIOD
+#define DISP_DC_Pin GPIO_PIN_3
+#define DISP_DC_GPIO_Port GPIOB
+#define DISP_BKLT_Pin GPIO_PIN_4
+#define DISP_BKLT_GPIO_Port GPIOB
 
 /* USER CODE BEGIN Private defines */
 
