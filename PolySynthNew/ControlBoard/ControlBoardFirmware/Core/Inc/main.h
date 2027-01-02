@@ -83,6 +83,8 @@ void Error_Handler(void);
 #define DISP_CS_GPIO_Port GPIOA
 #define DISP_SCK_Pin GPIO_PIN_10
 #define DISP_SCK_GPIO_Port GPIOC
+#define DISP_MISO_Pin GPIO_PIN_11
+#define DISP_MISO_GPIO_Port GPIOC
 #define DISP_MOSI_Pin GPIO_PIN_12
 #define DISP_MOSI_GPIO_Port GPIOC
 #define DISP_RST_Pin GPIO_PIN_2
